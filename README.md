@@ -15,8 +15,8 @@ Use it for startup discovery, competitor watch, lead generation, investment sour
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Fazier Product API](#fazier-product-api) | `/v2/fazier/product` | 1 | Get one Fazier launch, including its pitch, makers, and product URL. |
-| [Fazier Search API](#fazier-search-api) | `/v2/fazier/search` | 1 | List Fazier product launches for a day, a week, or a keyword. |
+| [Fazier Product API](#fazier-product-api) | `/v2/fazier/product` | 100 | Get one Fazier launch, including its pitch, makers, and product URL. |
+| [Fazier Search API](#fazier-search-api) | `/v2/fazier/search` | 100 | List Fazier product launches for a day, a week, or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Get one Fazier launch, including its pitch, makers, and product URL.
 
-`GET | POST https://api.piloterr.com/v2/fazier/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fazier/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -214,7 +214,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Fazier product launches for a day, a week, or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/fazier/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fazier/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -385,7 +385,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/fazier/product` **1**, `/v2/fazier/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/fazier/product` **100**, `/v2/fazier/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Fazier API return?
 
